@@ -1,1 +1,2 @@
-# Dia-02-modelo-osi-tcp-ip
+# Dia 02 Modelo OSI E TCP-IP
+- objetivo: entender camadas e fluxo de dados
